@@ -3,8 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Каталог тротуарной плитки для архитектурных проектов | PAVIX</title>
-<meta name="description" content="Серии тротуарной плитки PAVIX для благоустройства городской среды: площади, парки, набережные и общественные пространства.">
+  <title>Каталог решений | PAVIX</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tenor+Sans:ital,wght@0,400;1,400&display=swap">
   <style>
     * {
@@ -271,8 +270,6 @@
   margin-right: auto;
 }
 </style>
-  <link rel="stylesheet" href="assets/pavix-common.css">
-  <script src="assets/pavix-common.js" defer></script>
 </head>
 <body>
   <header class="pavix-header">
@@ -280,13 +277,14 @@
       <div class="pavix-header__logo-group">
         <a href="index.html" class="pavix-header__logo">PAVIX</a>
         <span class="pavix-header__tagline">искусство мощения</span>
-      </div> <button class="pavix-burger" aria-label="Открыть меню" aria-expanded="false"><span></span></button> <div class="pavix-nav-wrap"><nav>
+      </div>
+      <nav>
         <ul class="pavix-header__nav">
           <li class="pavix-header__nav-item"><a href="catalog.html">Каталог решений</a></li>
           <li class="pavix-header__nav-item"><a href="#cont">Контакты</a></li>
           <li class="pavix-header__nav-item"><a href="#popup:pavix" role="button" aria-haspopup="dialog">Получить предложение</a></li>
         </ul>
-      </nav></div>
+      </nav>
     </div>
   </header>
 
@@ -298,6 +296,41 @@
       </p>
 
       <div class="catalog-grid">
+        <a href="bellpasso.html" class="catalog-card">
+          <div class="catalog-image">
+            <img src="https://cdn.jsdelivr.net/gh/uspehov11112/Pavix@efe736f479f10554ceb536b0732d537fd3f6b191/New%20Cards/Belpasso/Main.jpg" alt="Бельпассо Премио" loading="lazy">
+          </div>
+          <div class="catalog-title">БЕЛЬПАССО ПРЕМИО</div>
+          <p class="catalog-tagline">Премиум-класс с фактурой натурального камня</p>
+        </a>
+        <a href="city.html" class="catalog-card">
+          <div class="catalog-image">
+            <img src="https://cdn.jsdelivr.net/gh/uspehov11112/Pavix@efe736f479f10554ceb536b0732d537fd3f6b191/New%20Cards/City/Main.jpg" alt="City" loading="lazy">
+          </div>
+          <div class="catalog-title">CITY</div>
+          <p class="catalog-tagline">Городская дисциплина поверхности</p>
+        </a>
+        <a href="concept.html" class="catalog-card">
+          <div class="catalog-image">
+            <img src="https://cdn.jsdelivr.net/gh/uspehov11112/Pavix@efe736f479f10554ceb536b0732d537fd3f6b191/New%20Cards/Concept%20Design/Main.jpg" alt="Concept" loading="lazy">
+          </div>
+          <div class="catalog-title">CONCEPT</div>
+          <p class="catalog-tagline">Строгая геометрия и спокойная графика</p>
+        </a>
+        <a href="urban.html" class="catalog-card">
+          <div class="catalog-image">
+            <img src="https://cdn.jsdelivr.net/gh/uspehov11112/Pavix@efe736f479f10554ceb536b0732d537fd3f6b191/New%20Cards/Urban/Main.jpg" alt="Urban" loading="lazy">
+          </div>
+          <div class="catalog-title">URBAN</div>
+          <p class="catalog-tagline">Текстура для интенсивной среды</p>
+        </a>
+        <a href="crossbar.html" class="catalog-card">
+          <div class="catalog-image">
+            <img src="https://cdn.jsdelivr.net/gh/uspehov11112/Pavix@efe736f479f10554ceb536b0732d537fd3f6b191/New%20Cards/Crossbar/Main.jpg" alt="Crossbar" loading="lazy">
+          </div>
+          <div class="catalog-title">CROSSBAR</div>
+          <p class="catalog-tagline">Ритм, линия, архитектурная композиция</p>
+        </a>
       </div>
     </div>
   </section>
@@ -328,37 +361,5 @@
       });
     })();
   </script>
-<div class="pavix-modal" id="pavixModal" aria-hidden="true">
-  <div class="pavix-modal__backdrop" role="presentation"></div>
-  <div class="pavix-modal__dialog" role="dialog" aria-modal="true" aria-label="Получить предложение">
-    <div class="pavix-modal__header">
-      <div class="pavix-modal__title">Получить предложение</div>
-      <button class="pavix-modal__close" type="button" aria-label="Закрыть">×</button>
-    </div>
-    <div class="pavix-modal__body">
-      <form class="pavix-form" data-pavix-form="popup">
-        <input name="name" type="text" placeholder="Ваше имя" required>
-        <input name="phone" type="tel" placeholder="Телефон" required>
-        <input name="email" type="email" placeholder="Email (необязательно)">
-        <textarea name="comment" placeholder="Комментарий (объект, объём, сроки)"></textarea>
-        <button type="submit">Отправить</button>
-      </form>
-    </div>
-  </div>
-</div>
-
-<section class="pavix-contact" id="cont">
-  <div class="pavix-contact__inner">
-    <h2>Получить предложение</h2>
-    <p class="pavix-contact__hint">Оставьте контакты — подготовим предложение под ваш проект.</p>
-    <form class="pavix-form">
-      <input name="name" type="text" placeholder="Ваше имя" required>
-      <input name="phone" type="tel" placeholder="Телефон" required>
-      <textarea name="comment" placeholder="Комментарий (объект, объём, сроки)"></textarea>
-      <button type="submit">Отправить</button>
-    </form>
-  </div>
-</section>
-
 </body>
 </html>
