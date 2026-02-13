@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог тротуарной плитки для архитектурных проектов | PAVIX</title>
+<meta name="description" content="Серии тротуарной плитки PAVIX для благоустройства городской среды: площади, парки, набережные и общественные пространства.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tenor+Sans:ital,wght@0,400;1,400&display=swap">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Tenor Sans', serif;
+      color: #2b2b2b;
+      letter-spacing: 0.02em;
+      background: #ffffff;
+      line-height: 1.6;
+    }
+
+    .pavix-header {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 20px 0;
+      border-bottom: 1px solid #f0f0f0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .pavix-header__container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 40px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+    }
+
+    .pavix-header__logo-group {
+      display: flex;
+      align-items: baseline;
+      gap: 16px;
+    }
+
+    .pavix-header__logo {
+      font-family: 'Tenor Sans', sans-serif;
+      font-size: 32px;
+      font-weight: 400;
+      letter-spacing: 1.2px;
+      color: #333333 !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      line-height: 1 !important;
+      display: inline !important;
+      text-decoration: none !important;
+    }
+
+    .pavix-header__tagline {
+      font-family: 'Tenor Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 300;
+      font-style: italic;
+      letter-spacing: 0.4px;
+      color: #666666 !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      line-height: 1 !important;
+      display: inline !important;
+    }
+
+    .pavix-header__nav {
+      display: flex;
+      gap: 40px;
+      list-style: none !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      align-items: baseline;
+    }
+
+    .pavix-header__nav-item {
+      display: inline !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+
+    .pavix-header__nav-item a {
+      font-family: 'Tenor Sans', sans-serif;
+      font-size: 14px;
+      font-weight: 400;
+      color: #333333 !important;
+      text-decoration: none !important;
+    }
+
+    .pavix-header__nav-item a:hover {
+      text-decoration: underline !important;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 40px;
+    }
+
+    .section {
+      margin-bottom: 120px;
+      padding-top: 60px;
+    }
+
+    .section-title {
+      font-size: 28px;
+      font-weight: 400;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #333333;
+      margin-bottom: 12px;
+    }
+
+    .section-subtitle {
+      font-size: 16px;
+      color: #666666;
+      margin-bottom: 48px;
+      max-width: 640px;
+    }
+
+    #catalog .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    #catalog .catalog-card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    #catalog .catalog-image {
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      border-radius: 16px;
+    }
+
+    #catalog .catalog-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    #catalog .catalog-title {
+      margin-top: 14px;
+      font-size: 20px;
+      letter-spacing: 0.06em;
+      text-align: center;
+    }
+
+    #catalog .catalog-tagline {
+      font-size: 14px;
+      opacity: 0.7;
+      text-align: center;
+    }
+
+    @media (max-width: 1024px) {
+      .pavix-header__container {
+        padding: 0 20px;
+      }
+      .pavix-header__nav {
+        gap: 24px;
+      }
+      #catalog .catalog-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .pavix-header {
+        padding: 16px 0;
+      }
+      .pavix-header__container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+      .pavix-header__logo {
+        font-size: 28px;
+      }
+      .pavix-header__nav {
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+      .container {
+        padding: 0 20px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      #catalog .catalog-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .pavix-header__logo {
+        font-size: 24px;
+      }
+    }
+
+    .cookie-banner {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 16px;
+      background: rgba(0, 0, 0, 0.65);
+      color: #ffffff;
+      font-size: 13px;
+      font-family: 'Tenor Sans', Arial, sans-serif;
+      z-index: 2000;
+    }
+
+    .cookie-banner__button {
+      margin-left: 16px;
+      padding: 6px 20px;
+      font-size: 12px;
+      font-family: 'Tenor Sans', Arial, sans-serif;
+      border: none;
+      background: #ffffff;
+      color: #333333;
+      cursor: pointer;
+      border-radius: 2px;
+    }
+  /* Catalog – center text + unify card images */
+.catalog-hero, .catalog-hero *{text-align:center;}
+.catalog-grid .card, .catalog-grid .card *{text-align:center;}
+.catalog-grid .card img{width:100%; height:260px; object-fit:cover; display:block;}
+
+
+/* --- Catalog centered header + cards --- */
+#catalog .container{ text-align:center; }
+#catalog .cards, #catalog .catalog-grid, #catalog .grid{ text-align:left; }
+#catalog .card, #catalog .series-card, #catalog .catalog-card{ text-align:center; }
+#catalog .card p, #catalog .series-card p, #catalog .catalog-card p{ margin-left:auto; margin-right:auto; }
+
+
+
+/* --- Crystalid slider + trim fixes --- */
+#crystalid input[type="range"]{ accent-color:#111; }
+#crystalid input[type="range"]::-webkit-slider-runnable-track{ background:#d7d7d7; height:6px; border-radius:999px; }
+#crystalid input[type="range"]::-moz-range-track{ background:#d7d7d7; height:6px; border-radius:999px; }
+#crystalid input[type="range"]::-webkit-slider-thumb{ background:#111; border:2px solid #111; width:18px; height:18px; border-radius:999px; margin-top:-6px; -webkit-appearance:none; appearance:none; }
+#crystalid input[type="range"]::-moz-range-thumb{ background:#111; border:2px solid #111; width:18px; height:18px; border-radius:999px; }
+#crystalid .crystalid-meta-row .v{ text-align:right; }
+#crystalid #crystalidImgA, #crystalid #crystalidImgB{ clip-path: inset(0 0 0 1px); }
+
+</style>
+
+<style>
+/* PAVIX quick fix: center catalog subtitle */
+#catalog .section-subtitle,
+#catalog .catalog-subtitle,
+#catalog p.section-subtitle{
+  text-align: center !important;
+  margin-left: auto;
+  margin-right: auto;
+}
+</style>
+  <link rel="stylesheet" href="assets/pavix-common.css">
+  <script src="assets/pavix-common.js" defer></script>
+</head>
+<body>
+  <header class="pavix-header">
+    <div class="pavix-header__container">
+      <div class="pavix-header__logo-group">
+        <a href="index.html" class="pavix-header__logo">PAVIX</a>
+        <span class="pavix-header__tagline">искусство мощения</span>
+      </div> <button class="pavix-burger" aria-label="Открыть меню" aria-expanded="false"><span></span></button> <div class="pavix-nav-wrap"><nav>
+        <ul class="pavix-header__nav">
+          <li class="pavix-header__nav-item"><a href="catalog.html">Каталог решений</a></li>
+          <li class="pavix-header__nav-item"><a href="#cont">Контакты</a></li>
+          <li class="pavix-header__nav-item"><a href="#popup:pavix" role="button" aria-haspopup="dialog">Получить предложение</a></li>
+        </ul>
+      </nav></div>
+    </div>
+  </header>
+
+  <section id="catalog" class="section">
+    <div class="container" style="text-align:center;">
+      <h1 class="section-title">Каталог решений</h1>
+      <p class="section-subtitle">
+        Серии Pavix для архитектурных проектов и благоустройства городской среды.
+      </p>
+
+      <div class="catalog-grid">
+      </div>
+    </div>
+  </section>
+
+  <div id="cookie-banner" class="cookie-banner">
+    <span>Мы используем файлы cookie для улучшения пользовательского опыта</span>
+    <button type="button" id="cookie-accept" class="cookie-banner__button">Хорошо</button>
+  </div>
+  <script type="text/javascript">
+    (function () {
+      var banner = document.getElementById('cookie-banner');
+      if (!banner) return;
+      try {
+        if (window.localStorage && localStorage.getItem('pavixCookieConsent') === 'accepted') {
+          return;
+        }
+      } catch (e) {}
+      banner.style.display = 'flex';
+      var button = document.getElementById('cookie-accept');
+      if (!button) return;
+      button.addEventListener('click', function () {
+        try {
+          if (window.localStorage) {
+            localStorage.setItem('pavixCookieConsent', 'accepted');
+          }
+        } catch (e) {}
+        banner.style.display = 'none';
+      });
+    })();
+  </script>
+<div class="pavix-modal" id="pavixModal" aria-hidden="true">
+  <div class="pavix-modal__backdrop" role="presentation"></div>
+  <div class="pavix-modal__dialog" role="dialog" aria-modal="true" aria-label="Получить предложение">
+    <div class="pavix-modal__header">
+      <div class="pavix-modal__title">Получить предложение</div>
+      <button class="pavix-modal__close" type="button" aria-label="Закрыть">×</button>
+    </div>
+    <div class="pavix-modal__body">
+      <form class="pavix-form" data-pavix-form="popup">
+        <input name="name" type="text" placeholder="Ваше имя" required>
+        <input name="phone" type="tel" placeholder="Телефон" required>
+        <input name="email" type="email" placeholder="Email (необязательно)">
+        <textarea name="comment" placeholder="Комментарий (объект, объём, сроки)"></textarea>
+        <button type="submit">Отправить</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<section class="pavix-contact" id="cont">
+  <div class="pavix-contact__inner">
+    <h2>Получить предложение</h2>
+    <p class="pavix-contact__hint">Оставьте контакты — подготовим предложение под ваш проект.</p>
+    <form class="pavix-form">
+      <input name="name" type="text" placeholder="Ваше имя" required>
+      <input name="phone" type="tel" placeholder="Телефон" required>
+      <textarea name="comment" placeholder="Комментарий (объект, объём, сроки)"></textarea>
+      <button type="submit">Отправить</button>
+    </form>
+  </div>
+</section>
+
+</body>
+</html>

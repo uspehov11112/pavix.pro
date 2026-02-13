@@ -1,0 +1,20 @@
+ErrorDocument 403 /404.html
+ErrorDocument 404 /404.html
+
+DirectoryIndex page106082566.html
+
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} /robots.txt
+RewriteCond "%{DOCUMENT_ROOT}/robots_%{HTTP_HOST}.txt" -f
+RewriteRule ^(.*)$ robots_%{HTTP_HOST}.txt [NC,L]
+RewriteRule ^catalog$ page88678196.html [NC]
+RewriteRule ^catalog/$ page88678196.html [NC]
+
+RewriteRule ^bellpasso$ page118211066.html [NC]
+RewriteRule ^bellpasso/$ page118211066.html [NC]
+
+RewriteRule ^concept$ page118737736.html [NC]
+RewriteRule ^concept/$ page118737736.html [NC]
+
+
